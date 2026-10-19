@@ -1,40 +1,71 @@
 {
   "name": "fullstackpack",
   "displayName": "FullStackPack",
-  "description": "Full Stack Development Kit",
-  "version": "0.0.2",
+  "description": "AI-free full stack kit: HTML/CSS, JavaScript/TypeScript, React, Vue, Node.js, Python, databases, API tooling, testing and containers.",
+  "version": "0.1.0",
   "publisher": "JanishPancholi",
+  "license": "MIT",
   "engines": {
-    "vscode": "^1.97.0"
+    "vscode": "^1.100.0"
   },
   "categories": [
     "Extension Packs"
   ],
-  "extensionPack": [  
+  "keywords": [
+    "full stack",
+    "extension pack",
+    "javascript",
+    "typescript",
+    "node",
+    "react",
+    "vue",
+    "python",
+    "database"
+  ],
+  "extensionPack": [
     "eamodio.gitlens",
-    "donjayamanne.githistory",
     "mhutchie.git-graph",
     "codezombiech.gitignore",
-    "dbaeumer.vscode-eslint",
-    "VisualStudioExptTeam.vscodeintellicode",
-    "formulahendry.code-runner",
-    "ritwickdey.LiveServer",
+
+    "editorconfig.editorconfig",
+    "usernamehw.errorlens",
+    "gruntfuggly.todo-tree",
+    "streetsidesoftware.code-spell-checker",
+    "christian-kohler.path-intellisense",
+    "redhat.vscode-yaml",
+    "tamasfe.even-better-toml",
     "yzhang.markdown-all-in-one",
-    "ms-azuretools.vscode-docker",
-    "ms-kubernetes-tools.vscode-kubernetes-tools",
+
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "yoavbls.pretty-ts-errors",
+
+    "ritwickdey.LiveServer",
+    "ecmel.vscode-html-css",
+    "formulahendry.auto-rename-tag",
+    "pranaygp.vscode-css-peek",
+    "bradlc.vscode-tailwindcss",
+    "dsznajder.es7-react-js-snippets",
+    "Vue.volar",
+
+    "christian-kohler.npm-intellisense",
+    "ms-python.python",
+    "charliermarsh.ruff",
+
+    "humao.rest-client",
+    "42Crunch.vscode-openapi",
+
+    "cweijan.vscode-database-client2",
+    "mongodb.mongodb-vscode",
+    "prisma.prisma",
+
+    "ms-playwright.playwright",
+    "vitest.explorer",
+
+    "ms-azuretools.vscode-containers",
+
     "ms-vscode-remote.remote-ssh",
     "ms-vscode-remote.remote-wsl",
-    "ms-vscode-remote.remote-containers",
-    "ms-vscode.cpptools",
-    "ms-vscode.cpptools-themes",
-    "jeff-hykin.better-cpp-syntax",
-    "twxs.cmake",
-    "ms-vscode.cmake-tools",
-    "llvm-vs-code-extensions.vscode-clangd",
-    "hashicorp.terraform",
-    "redhat.ansible",
-    "ms-vscode-remote.remote-ssh-edit",
-    "eamodio.tsl-proxy",
-    "gruntfuggly.todo-tree"
+    "ms-vscode-remote.remote-containers"
   ]
 }
