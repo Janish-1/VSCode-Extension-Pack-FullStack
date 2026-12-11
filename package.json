@@ -2,7 +2,7 @@
   "name": "fullstackpack",
   "displayName": "FullStackPack",
   "description": "AI-free full stack kit: HTML/CSS, JavaScript/TypeScript, React, Vue, Node.js, Python, databases, API tooling, testing and containers.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "JanishPancholi",
   "license": "MIT",
   "engines": {
@@ -24,22 +24,11 @@
   ],
   "extensionPack": [
     "eamodio.gitlens",
-    "mhutchie.git-graph",
-    "codezombiech.gitignore",
-
     "editorconfig.editorconfig",
     "usernamehw.errorlens",
-    "gruntfuggly.todo-tree",
-    "streetsidesoftware.code-spell-checker",
-    "christian-kohler.path-intellisense",
-    "redhat.vscode-yaml",
-    "tamasfe.even-better-toml",
-    "yzhang.markdown-all-in-one",
-
     "esbenp.prettier-vscode",
     "dbaeumer.vscode-eslint",
     "yoavbls.pretty-ts-errors",
-
     "ritwickdey.LiveServer",
     "ecmel.vscode-html-css",
     "formulahendry.auto-rename-tag",
@@ -47,25 +36,16 @@
     "bradlc.vscode-tailwindcss",
     "dsznajder.es7-react-js-snippets",
     "Vue.volar",
-
     "christian-kohler.npm-intellisense",
     "ms-python.python",
     "charliermarsh.ruff",
-
     "humao.rest-client",
     "42Crunch.vscode-openapi",
-
     "cweijan.vscode-database-client2",
     "mongodb.mongodb-vscode",
     "prisma.prisma",
-
     "ms-playwright.playwright",
     "vitest.explorer",
-
-    "ms-azuretools.vscode-containers",
-
-    "ms-vscode-remote.remote-ssh",
-    "ms-vscode-remote.remote-wsl",
-    "ms-vscode-remote.remote-containers"
+    "ms-azuretools.vscode-containers"
   ]
 }
